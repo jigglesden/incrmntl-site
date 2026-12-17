@@ -395,6 +395,10 @@
   .pair .to { color:var(--ink); font-family:var(--display); font-weight:600; display:flex; gap:10px; }
   .pair .to::before { content:"\2192"; color:var(--node-3); }
   @media (max-width:620px) { .pair { grid-template-columns:1fr; } }
+  .lp-list { margin:0; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:22px 40px; }
+  @media (max-width:700px) { .lp-list { grid-template-columns:1fr; } }
+  .lp-list h3 { font-size:1.2rem; margin:0 0 6px; }
+  .lp-list p { margin:0; }
   .route ol { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:28px; counter-reset:step; }
   @media (max-width:820px) { .route ol { grid-template-columns:1fr; } }
   .route li { counter-increment:step; border-top:4px solid var(--node-1); padding-top:16px; }
@@ -426,6 +430,8 @@
   .lk-n { fill:var(--ink); } .lk-t { fill:var(--muted); }
   /* orange buttons: space below (James, 2026-12-17) */
   .btn { margin-bottom:20px; } .ctas .btn { margin-bottom:0; } .ctas { margin-bottom:20px; }
+  .foot-links { flex-basis:100%; display:flex; flex-wrap:wrap; gap:6px 20px; order:-1; margin-bottom:6px; }
+  .foot-links a { font-family:var(--display); font-size:.88rem; color:var(--muted); }
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-19EDGKR2MZ"></script>
@@ -511,6 +517,16 @@
         the business runs it without me.</p>
       </li>
     </ol>
+  </section>
+
+  <section class="route" aria-labelledby="hw-h">
+    <h2 id="hw-h">How the work gets done</h2>
+    <ul class="lp-list">
+      <li><h3>Real costs before real prices</h3><p>Most pricing work stalls because nobody knows what one unit actually costs. I build a costing tool for the business, from inputs, labour and overhead, so every price has a floor you can trust. It stays with you and moves when your costs do.</p></li>
+      <li><h3>Twenty-eight years of the same problems</h3><p>Startups, scale-ups and owner-led businesses, in dental devices, horticulture technology, software and bridal. Most problems have been seen before. Knowing which one you have is most of the work.</p></li>
+      <li><h3>AI for the legwork, judgement for the calls</h3><p>I run my own businesses on AI tools I've built: an operations platform, automated reporting, and research that used to take a team. The judgement stays human. The result is a diagnosis in weeks rather than months, and changes that get built rather than recommended.</p></li>
+      <li><h3>Better use of AI in your business</h3><p>Where it fits, I'll show your team how to use AI on the work that actually takes their time, not just the emails.</p></li>
+    </ul>
   </section>
 
   <section class="method">
@@ -635,6 +651,7 @@
       It's the one change that lifts margin without one more customer. Most
       prices were set once and never tested.
     </p>
+    <p class="more"><a href="/pricing-consultant.html">Pricing consultant</a></p>
   </section>
 
   <section class="proof-wrap" aria-labelledby="proof-h">
@@ -658,6 +675,7 @@
   </section>
 
   <footer>
+    <nav class="foot-links" aria-label="More"><a href="/business-advisor-nz.html">Business advisor NZ</a><a href="/pricing-consultant.html">Pricing consultant</a><a href="/tauranga.html">Business consultant Tauranga</a><a href="/tauranga-marketing-consultant.html">Marketing consultant Tauranga</a><a href="/contact.html">Contact</a></nav>
     <p>INCRMNTL. How big change actually happens.</p>
     <p>incrmntl.co</p>
   </footer>
