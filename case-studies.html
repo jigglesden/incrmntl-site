@@ -141,6 +141,12 @@
   }
   :root[data-theme="dark"] .clientmark.ink { display:none; }
   :root[data-theme="dark"] .clientmark.paper { display:block; }
+  /* Full menu on desktop; the Menu button only on phones and tablets. */
+  @media (min-width:900px) {
+    .burger { display:none; }
+    .menu, .menu[hidden] { display:flex; position:static; gap:2px; min-width:0; padding:0; border:0; background:none; box-shadow:none; }
+    .menu a { padding:8px 12px; }
+  }
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-19EDGKR2MZ"></script>
@@ -173,7 +179,7 @@
         <a href="/services.html">Services</a>
         <a href="/case-studies.html" aria-current="page">Case studies</a>
         <a href="/experience.html">Experience</a>
-        <a href="mailto:hello@incrmntl.co">Get in touch</a>
+        <a href="/contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -425,7 +431,7 @@
       If the useful part above was the reasoning rather than the result, that
       is the part worth buying.
     </p>
-    <a class="btn" href="mailto:hello@incrmntl.co">Book an Insight review</a>
+    <a class="btn" href="/contact.html">Book a diagnosis</a>
   </section>
 
   <footer>

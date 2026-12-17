@@ -1,0 +1,11 @@
+# Contact form sender for incrmntl.co (GitHub Pages cannot send email itself).
+# Deploy: npx wrangler deploy   Secret: npx wrangler secret put RESEND_API_KEY
+name = "incrmntl-forms"
+main = "contact.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+CONTACT_TO = "hello@incrmntl.co"
+CONTACT_FROM = "forms@incrmntl.co"
+ALLOW_ORIGIN = "https://incrmntl.co"

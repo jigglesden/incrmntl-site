@@ -132,6 +132,12 @@
   footer { margin-top:clamp(44px,6vw,72px); border-top:1px solid var(--rule); padding-block:22px 40px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
   footer p { margin:0; font-size:.9rem; color:var(--muted); }
   footer a { color:var(--muted); }
+  /* Full menu on desktop; the Menu button only on phones and tablets. */
+  @media (min-width:900px) {
+    .burger { display:none; }
+    .menu, .menu[hidden] { display:flex; position:static; gap:2px; min-width:0; padding:0; border:0; background:none; box-shadow:none; }
+    .menu a { padding:8px 12px; }
+  }
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-19EDGKR2MZ"></script>
@@ -164,7 +170,7 @@
         <a href="/services.html">Services</a>
         <a href="/case-studies.html">Case studies</a>
         <a href="/experience.html" aria-current="page">Experience</a>
-        <a href="mailto:hello@incrmntl.co">Get in touch</a>
+        <a href="/contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -348,7 +354,7 @@
       conversation is about what you have already got.
     </p>
     <div class="actions">
-      <a class="btn" href="mailto:hello@incrmntl.co">Book an Insight review</a>
+      <a class="btn" href="/contact.html">Book a diagnosis</a>
       <a class="li" href="https://www.linkedin.com/in/jamesigglesden" rel="noopener" target="_blank">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
         LinkedIn
