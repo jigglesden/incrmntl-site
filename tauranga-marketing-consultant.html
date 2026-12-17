@@ -113,6 +113,8 @@
   .lockup svg { width:auto; height:40px; }
   @media (min-width:700px) { .lockup svg { width:auto; height:60px; } }
   .lk-n { fill:var(--ink); } .lk-t { fill:var(--muted); }
+  /* orange buttons: space below (James, 2026-12-17) */
+  .btn { margin-bottom:20px; } .ctas .btn { margin-bottom:0; } .ctas { margin-bottom:20px; }
   /* ---------- 2026-12 homepage: A to B ---------- */
   .ctas { display:flex; flex-wrap:wrap; gap:12px 22px; align-items:center; }
   .btn-quiet { font-family:var(--display); font-weight:600; color:var(--ink); text-decoration:underline; text-underline-offset:4px; text-decoration-color:var(--rule); }
@@ -149,6 +151,11 @@
   @media (max-width:700px) { .lp-list { grid-template-columns:1fr; } }
   .lp-list h3 { font-size:1.2rem; margin:0 0 6px; }
   .lp-list p { margin:0; }
+  .faq { padding-block:clamp(28px,4.5vw,52px); border-top:1px solid var(--rule); }
+  .faq h2 { font-size:var(--step); font-weight:700; letter-spacing:-.015em; line-height:1.12; margin:0 0 18px; }
+  .qa { padding-block:16px; border-top:1px solid var(--rule); max-width:72ch; }
+  .qa h3 { font-size:1.15rem; margin:0 0 6px; }
+  .qa p { margin:0; }
   .lp-text p { max-width:var(--measure); margin:0 0 14px; }
   :root { --step: clamp(1.6rem, 1.1rem + 2.2vw, 2.9rem); }
   .hero .ctas { margin-top:24px; }
@@ -157,10 +164,9 @@
   .argument p { margin:0; max-width:var(--measure); font-size:1.12rem; }
   .argument .eyebrow { margin-bottom:10px; }
   .argument h2 { font-size:var(--step); font-weight:700; letter-spacing:-.015em; line-height:1.12; margin:0 0 10px; }
-  /* orange buttons: space below (James, 2026-12-17) */
-  .btn { margin-bottom:20px; } .ctas .btn { margin-bottom:0; } .ctas { margin-bottom:20px; }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "INCRMNTL", "url": "https://incrmntl.co/", "description": "Marketing consultant in Tauranga. Marketing tied to revenue: price, offer and website first, then channels, email and agencies held to results.", "telephone": "+64 27 303 0505", "email": "hello@incrmntl.co", "image": "https://incrmntl.co/img/og-home.png", "logo": "https://incrmntl.co/favicon.svg", "address": {"@type": "PostalAddress", "addressLocality": "Tauranga", "addressRegion": "Bay of Plenty", "addressCountry": "NZ"}, "areaServed": "New Zealand", "founder": {"@type": "Person", "name": "James Igglesden", "sameAs": "https://www.linkedin.com/in/jamesigglesden"}, "makesOffer": {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Marketing consultancy, Tauranga", "url": "https://incrmntl.co/tauranga-marketing-consultant.html"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a marketing consultant do?", "acceptedAnswer": {"@type": "Answer", "text": "Decides where the marketing money should go, sets up measurement so you can see what works, and fixes what sits upstream, the offer and the website, first. Then manages channels and agencies against results."}}, {"@type": "Question", "name": "Do I need a marketing consultant or a marketing agency?", "acceptedAnswer": {"@type": "Answer", "text": "An agency runs campaigns. A consultant decides which campaigns are worth running and holds the agency to them. If you already have an agency and can't tell whether it is working, you need the consultant first."}}, {"@type": "Question", "name": "Why isn't my website getting enquiries?", "acceptedAnswer": {"@type": "Answer", "text": "Usually one of three things: the wrong people arrive, the page doesn't answer what they came for, or the next step is hard to take. Analytics and session recordings show which one it is."}}, {"@type": "Question", "name": "How do you measure marketing?", "acceptedAnswer": {"@type": "Answer", "text": "Against enquiries and revenue by channel, not clicks or impressions. That means analytics set up to record the actions that matter, such as a form sent or a call made."}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-19EDGKR2MZ"></script>
 <script>
@@ -170,6 +176,8 @@
 
   gtag('config', 'G-19EDGKR2MZ');
 </script>
+<!-- Microsoft Clarity (project zu9hhehpzn, James's Clarity login) -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zu9hhehpzn");</script>
 </head>
 <body>
 
@@ -245,6 +253,24 @@
       <div><b>120+</b><span>clients from one, in my first business</span></div>
     </div>
     <p class="more"><a href="/experience.html">Experience</a></p>
+  </section>
+
+  <section class="route" aria-labelledby="hw-h">
+    <h2 id="hw-h">How the work gets done</h2>
+    <ul class="lp-list">
+      <li><h3>Real costs before real prices</h3><p>Most pricing work stalls because nobody knows what one unit actually costs. I build a costing tool for the business, from inputs, labour and overhead, so every price has a floor you can trust. It stays with you and moves when your costs do.</p></li>
+      <li><h3>Twenty-eight years of the same problems</h3><p>Startups, scale-ups and owner-led businesses, in dental devices, horticulture technology, software and bridal. Most problems have been seen before. Knowing which one you have is most of the work.</p></li>
+      <li><h3>AI for the legwork, judgement for the calls</h3><p>I run my own businesses on AI tools I've built: an operations platform, automated reporting, and research that used to take a team. The judgement stays human. The result is a diagnosis in weeks rather than months, and changes that get built rather than recommended.</p></li>
+      <li><h3>Better use of AI in your business</h3><p>Where it fits, I'll show your team how to use AI on the work that actually takes their time, not just the emails.</p></li>
+    </ul>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions</h2>
+    <div class="qa"><h3>What does a marketing consultant do?</h3><p>Decides where the marketing money should go, sets up measurement so you can see what works, and fixes what sits upstream, the offer and the website, first. Then manages channels and agencies against results.</p></div>
+    <div class="qa"><h3>Do I need a marketing consultant or a marketing agency?</h3><p>An agency runs campaigns. A consultant decides which campaigns are worth running and holds the agency to them. If you already have an agency and can't tell whether it is working, you need the consultant first.</p></div>
+    <div class="qa"><h3>Why isn't my website getting enquiries?</h3><p>Usually one of three things: the wrong people arrive, the page doesn't answer what they came for, or the next step is hard to take. Analytics and session recordings show which one it is.</p></div>
+    <div class="qa"><h3>How do you measure marketing?</h3><p>Against enquiries and revenue by channel, not clicks or impressions. That means analytics set up to record the actions that matter, such as a form sent or a call made.</p></div>
   </section>
 
   <section class="close">

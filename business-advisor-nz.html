@@ -113,6 +113,8 @@
   .lockup svg { width:auto; height:40px; }
   @media (min-width:700px) { .lockup svg { width:auto; height:60px; } }
   .lk-n { fill:var(--ink); } .lk-t { fill:var(--muted); }
+  /* orange buttons: space below (James, 2026-12-17) */
+  .btn { margin-bottom:20px; } .ctas .btn { margin-bottom:0; } .ctas { margin-bottom:20px; }
   /* ---------- 2026-12 homepage: A to B ---------- */
   .ctas { display:flex; flex-wrap:wrap; gap:12px 22px; align-items:center; }
   .btn-quiet { font-family:var(--display); font-weight:600; color:var(--ink); text-decoration:underline; text-underline-offset:4px; text-decoration-color:var(--rule); }
@@ -149,6 +151,11 @@
   @media (max-width:700px) { .lp-list { grid-template-columns:1fr; } }
   .lp-list h3 { font-size:1.2rem; margin:0 0 6px; }
   .lp-list p { margin:0; }
+  .faq { padding-block:clamp(28px,4.5vw,52px); border-top:1px solid var(--rule); }
+  .faq h2 { font-size:var(--step); font-weight:700; letter-spacing:-.015em; line-height:1.12; margin:0 0 18px; }
+  .qa { padding-block:16px; border-top:1px solid var(--rule); max-width:72ch; }
+  .qa h3 { font-size:1.15rem; margin:0 0 6px; }
+  .qa p { margin:0; }
   .lp-text p { max-width:var(--measure); margin:0 0 14px; }
   :root { --step: clamp(1.6rem, 1.1rem + 2.2vw, 2.9rem); }
   .hero .ctas { margin-top:24px; }
@@ -157,10 +164,9 @@
   .argument p { margin:0; max-width:var(--measure); font-size:1.12rem; }
   .argument .eyebrow { margin-bottom:10px; }
   .argument h2 { font-size:var(--step); font-weight:700; letter-spacing:-.015em; line-height:1.12; margin:0 0 10px; }
-  /* orange buttons: space below (James, 2026-12-17) */
-  .btn { margin-bottom:20px; } .ctas .btn { margin-bottom:0; } .ctas { margin-bottom:20px; }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "INCRMNTL", "url": "https://incrmntl.co/", "description": "Business advisor, business consultant and growth consultant for owner-led New Zealand businesses. Find the few changes that matter, then make them: pricing, offer, website, marketing and systems.", "telephone": "+64 27 303 0505", "email": "hello@incrmntl.co", "image": "https://incrmntl.co/img/og-home.png", "logo": "https://incrmntl.co/favicon.svg", "address": {"@type": "PostalAddress", "addressLocality": "Tauranga", "addressRegion": "Bay of Plenty", "addressCountry": "NZ"}, "areaServed": "New Zealand", "founder": {"@type": "Person", "name": "James Igglesden", "sameAs": "https://www.linkedin.com/in/jamesigglesden"}, "makesOffer": {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business advisory", "url": "https://incrmntl.co/business-advisor-nz.html"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does a business advisor do?", "acceptedAnswer": {"@type": "Answer", "text": "Looks at the whole business, works out what is holding growth back and what to change first, then helps make those changes. Advice only pays for itself once it is implemented."}}, {"@type": "Question", "name": "What is the difference between a business advisor and a business consultant?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly the name. An advisor tends to guide, a consultant tends to deliver a project. INCRMNTL does both: the diagnosis, then the work."}}, {"@type": "Question", "name": "Who do you work with?", "acceptedAnswer": {"@type": "Answer", "text": "Owner-led New Zealand businesses that already sell, where growth has stalled or has outgrown how the business runs."}}, {"@type": "Question", "name": "Do you only work in Tauranga?", "acceptedAnswer": {"@type": "Answer", "text": "No. I'm based in Tauranga and work with businesses across New Zealand, mostly remotely, in person where it helps."}}, {"@type": "Question", "name": "How do we start?", "acceptedAnswer": {"@type": "Answer", "text": "With a free 15-minute call. If it is a fit, the next step is a fixed-fee diagnosis, and you keep the plan whether we go further or not."}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-19EDGKR2MZ"></script>
 <script>
@@ -170,6 +176,8 @@
 
   gtag('config', 'G-19EDGKR2MZ');
 </script>
+<!-- Microsoft Clarity (project zu9hhehpzn, James's Clarity login) -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zu9hhehpzn");</script>
 </head>
 <body>
 
@@ -262,6 +270,25 @@
   <section class="lp-text" aria-labelledby="where-h">
     <h2 id="where-h" style="font-size:var(--step);margin:0 0 14px">Where I work</h2>
     <p>Based in Tauranga, working with businesses across New Zealand. Most of the work runs remotely, with time in person where it helps.</p>
+  </section>
+
+  <section class="route" aria-labelledby="hw-h">
+    <h2 id="hw-h">How the work gets done</h2>
+    <ul class="lp-list">
+      <li><h3>Real costs before real prices</h3><p>Most pricing work stalls because nobody knows what one unit actually costs. I build a costing tool for the business, from inputs, labour and overhead, so every price has a floor you can trust. It stays with you and moves when your costs do.</p></li>
+      <li><h3>Twenty-eight years of the same problems</h3><p>Startups, scale-ups and owner-led businesses, in dental devices, horticulture technology, software and bridal. Most problems have been seen before. Knowing which one you have is most of the work.</p></li>
+      <li><h3>AI for the legwork, judgement for the calls</h3><p>I run my own businesses on AI tools I've built: an operations platform, automated reporting, and research that used to take a team. The judgement stays human. The result is a diagnosis in weeks rather than months, and changes that get built rather than recommended.</p></li>
+      <li><h3>Better use of AI in your business</h3><p>Where it fits, I'll show your team how to use AI on the work that actually takes their time, not just the emails.</p></li>
+    </ul>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions</h2>
+    <div class="qa"><h3>What does a business advisor do?</h3><p>Looks at the whole business, works out what is holding growth back and what to change first, then helps make those changes. Advice only pays for itself once it is implemented.</p></div>
+    <div class="qa"><h3>What is the difference between a business advisor and a business consultant?</h3><p>Mostly the name. An advisor tends to guide, a consultant tends to deliver a project. INCRMNTL does both: the diagnosis, then the work.</p></div>
+    <div class="qa"><h3>Who do you work with?</h3><p>Owner-led New Zealand businesses that already sell, where growth has stalled or has outgrown how the business runs.</p></div>
+    <div class="qa"><h3>Do you only work in Tauranga?</h3><p>No. I'm based in Tauranga and work with businesses across New Zealand, mostly remotely, in person where it helps.</p></div>
+    <div class="qa"><h3>How do we start?</h3><p>With a free 15-minute call. If it is a fit, the next step is a fixed-fee diagnosis, and you keep the plan whether we go further or not.</p></div>
   </section>
 
   <section class="close">
